@@ -23,8 +23,6 @@ dist-ssr
 *.sln
 *.sw?
 
-# Claude local config
-.claude
 
 # Laporan tugas (bukan bagian kode)
 *.pdf
